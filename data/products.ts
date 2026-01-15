@@ -1,0 +1,108 @@
+import { Product } from '@/types/product';
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Valoir Fort',
+    description: 'Earthy, Smoky, and Masculine.',
+    price: 2500,
+    image: '/Products/IMG-20260105-WA0028.jpg',
+    category: 'Woody',
+    notes: {
+      top: ['Bergamot', 'Black Pepper'],
+      middle: ['Vetiver', 'Cedar'],
+      base: ['Earthy Notes', 'Smoke'],
+    },
+  },
+  {
+    id: '2',
+    name: 'Valoir Voyage',
+    description: 'A sweet, vibrant citrus fragrance.',
+    price: 2500,
+    image: '/Products/IMG-20260105-WA0029.jpg',
+    category: 'Citrus',
+    notes: {
+      top: ['Green Mandarin', 'Lemon'],
+      middle: ['Neroli'],
+      base: ['White Musk'],
+    },
+  },
+  {
+    id: '3',
+    name: 'Valoir Bella',
+    description: 'Secret Vanilla - An elegant fragrance for women.',
+    price: 2500,
+    image: '/Products/IMG-20260112-WA0004.jpg',
+    category: 'Floral',
+    notes: {
+      top: ['Pear', 'Peach'],
+      middle: ['Vanilla'],
+      base: ['Musk', 'Sandalwood'],
+    },
+  },
+  {
+    id: '4',
+    name: 'Valoir Rolls-Royce',
+    description: 'Luxury perfume inspired by the iconic Rolls-Royce.',
+    price: 2500,
+    image: '/Products/IMG-20260112-WA0006.jpg',
+    category: 'Luxury',
+    notes: {
+      top: ['Saffron'],
+      middle: ['Precious Woods'],
+      base: ['Amber', 'Musk'],
+    },
+  },
+  {
+    id: '5',
+    name: 'Valoir Lush',
+    description: 'Playful, juicy, and vibrant.',
+    price: 2500,
+    image: '/Products/IMG-20260112-WA0045.jpg',
+    category: 'Fruity',
+    notes: {
+      top: ['Red berries', 'Mango', 'Pear', 'Apple'],
+      middle: ['Floral Accord'],
+      base: ['Musk', 'Creamy Sandalwood', 'Vanilla Sugar'],
+    },
+  },
+  {
+    id: '6',
+    name: 'Valoir Mystique',
+    description: 'Mysterious, seductive, and alluring.',
+    price: 2500,
+    image: '/Products/IMG-20260112-WA0045.jpg',
+    category: 'Oriental',
+    notes: {
+      top: ['Black orchid', 'Plum'],
+      middle: ['Vanilla'],
+      base: ['Patchouli', 'Oud', 'Dark Musk'],
+    },
+  },
+  {
+    id: '7',
+    name: 'Valoir Vigor',
+    description: 'Warm, fiery, and intense.',
+    price: 2500,
+    image: '/Products/IMG-20260112-WA0046.jpg',
+    category: 'Spicy',
+    notes: {
+      top: ['Cardamom', 'Black pepper', 'Clove', 'Saffron'],
+      middle: ['Incense'],
+      base: ['Amber', 'Cinnamon bark', 'Smoky wood'],
+    },
+  },
+  {
+    id: '8',
+    name: 'Valoir Voyage Explorer',
+    description: 'Adventurous, free-spirited, and wild.',
+    price: 2500,
+    image: '/Products/IMG-20260112-WA0046.jpg',
+    category: 'Fresh',
+    notes: {
+      top: ['Pine', 'Sage', 'Bergamot', 'Marine accord'],
+      middle: ['Geranium'],
+      base: ['Vetiver', 'Patchouli', 'Sandalwood'],
+    },
+  },
+];
