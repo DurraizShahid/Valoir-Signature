@@ -17,10 +17,15 @@ export const metadata: Metadata = {
   title: "Valoir Signature - Luxury Fragrance Store",
   description: "Valoir Signature - Essence of Legacy. Discover exquisite perfumes and create your custom signature scent",
   icons: {
-    icon: '/logo.svg',
-    shortcut: '/logo.svg',
+    icon: [
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/logo.svg', type: 'image/svg+xml' },
+    ],
+    shortcut: '/favicon-32x32.png',
     apple: '/logo.svg',
   },
+  manifest: '/manifest.json',
 };
 
 export default function RootLayout({
