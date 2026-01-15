@@ -2,7 +2,18 @@ import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import { CartItem, CustomPerfume } from '@/types/product';
 
-const storage = typeof window !== 'undefined' ? localStorage : undefined;
+// Handle server-side rendering - localStorage is not available during SSR
+const getStorage = () => {
+  if (typeof window !== 'undefined') {
+    return localStorage;
+  }
+  // Return a mock storage for SSR
+  return {
+    getItem: () => null,
+    setItem: () => {},
+    removeItem: () => {},
+  };
+};
 
 interface CartStore {
   items: CartItem[];
@@ -111,7 +122,7 @@ export const useCartStore = create<CartStore>()(
     }),
     {
       name: 'perfume-cart-storage',
-      ...(storage && { storage: createJSONStorage(() => storage) }),
+      storage: createJSONStorage(() => getStorage()),
     }
   )
 );
